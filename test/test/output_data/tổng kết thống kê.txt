@@ -1,0 +1,23 @@
+TỔNG KẾT THỐNG KÊ DỮ LIỆU
+==================================================
+
+Tổng số cột: 28
+Tổng số dòng trong dữ liệu gốc: 100000
+
+PHÂN LOẠI THEO SỐ LƯỢNG GIÁ TRỊ DUY NHẤT:
+- Cột có > 100 giá trị duy nhất: 21 cột
+- Cột có 11-100 giá trị duy nhất: 2 cột
+- Cột có ≤ 10 giá trị duy nhất: 5 cột
+
+PHÂN LOẠI THEO MISSING VALUES:
+- Cột không có missing values: 20 cột
+- Cột có ≤ 5% missing: 3 cột
+- Cột có 5-20% missing: 5 cột
+- Cột có > 20% missing: 0 cột
+
+TOP 5 CỘT CÓ MISSING VALUES NHIỀU NHẤT:
+- Monthly_Inhand_Salary: 15.0% (15002 giá trị)
+- Type_of_Loan: 11.41% (11408 giá trị)
+- Name: 9.98% (9985 giá trị)
+- Credit_History_Age: 9.03% (9030 giá trị)
+- Num_of_Delayed_Payment: 7.0% (7002 giá trị)

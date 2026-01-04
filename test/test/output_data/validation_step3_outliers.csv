@@ -1,0 +1,18 @@
+Variable,Min,Max,Outliers,Status
+Age,14.0,56.0,0,✅ OK
+Annual_Income,7005.93,179987.28,0,✅ OK
+Monthly_Inhand_Salary,303.6454166666666,14978.336666666668,0,✅ OK
+Monthly_Balance,0.0077596647753352,1497.9419226959844,0,✅ OK
+Delay_from_due_date,-5.0,67.0,0,✅ OK
+Num_Bank_Accounts,0.0,18.0,0,✅ OK
+Num_Credit_Card,0.0,20.0,0,✅ OK
+Interest_Rate,1.0,34.0,0,✅ OK
+Total_EMI_per_month,0.0,1977.0,0,✅ OK
+Num_of_Delayed_Payment,0.0,28.0,0,✅ OK
+Num_Credit_Inquiries,0.0,17.0,0,✅ OK
+Num_of_Loan,0.0,9.0,0,✅ OK
+Amount_invested_monthly,0.0,4486.467699803055,0,✅ OK
+Credit_History_Age,1.0,404.0,0,✅ OK
+Outstanding_Debt,0.23,4998.07,0,✅ OK
+Credit_Utilization_Ratio,20.0,50.00000000000001,0,✅ OK
+Changed_Credit_Limit,-6.49,36.97,0,✅ OK

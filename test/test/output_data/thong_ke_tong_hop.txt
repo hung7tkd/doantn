@@ -1,0 +1,24 @@
+BÁO CÁO TỔNG HỢP THỐNG KÊ MÔ TẢ
+============================================================
+
+TỔNG QUAN DỮ LIỆU:
+- Tổng số dòng: 100000
+- Tổng số cột: 28
+- Số cột numeric: 8
+- Số cột categorical: 20
+
+THỐNG KÊ CỘT SỐ:
+- Số cột có std = 0: 0
+- Số cột có missing: 2
+- Top 3 cột có mean cao nhất:
+  + Monthly_Inhand_Salary: 4194.17
+  + Total_EMI_per_month: 1403.12
+  + Interest_Rate: 72.47
+
+THỐNG KÊ CỘT PHÂN LOẠI:
+- Số cột có unique = 1: 0
+- Số cột có missing: 6
+- Top 3 cột có nhiều giá trị unique nhất:
+  + ID: 100000 giá trị unique
+  + Monthly_Balance: 98792 giá trị unique
+  + Amount_invested_monthly: 91049 giá trị unique
